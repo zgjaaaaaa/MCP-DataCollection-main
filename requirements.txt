@@ -1,0 +1,7 @@
+pandas
+requests
+beautifulsoup4
+openpyxl
+playwright
+pyautogui
+pyperclip
